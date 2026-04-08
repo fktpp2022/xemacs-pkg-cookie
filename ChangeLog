@@ -1,0 +1,87 @@
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.17 released.
+
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.16 released.
+
+2014-05-13  Jerry James  <james@xemacs.org>
+
+	* .cvsignore: Remove.
+	* .hgignore: New file.
+
+2003-10-31  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.15 released.
+
+2003-03-09  Ben Wing  <ben@xemacs.org>
+
+	* Makefile:
+	Delete explicit compile:: and binkit: rules.
+
+2002-11-29  Ben Wing  <ben@xemacs.org>
+
+	* .cvsignore: Remove files now handled automatically by CVS.
+	* Makefile: Use `compile' instead of hard-coded `all'.
+
+2002-10-15  Ville Skyttä  <scop@xemacs.org>
+
+	* Makefile (srckit): Remove.
+
+2002-03-25  Steve Youngs  <youngs@xemacs.org>
+
+	* Makefile (VERSION): 1.14 released.
+
+2002-03-18  Jeff Miller  <jmiller@cablespeed.com>
+
+	* cookie1.el: Synch with GNU Emacs 21.1
+	* cookie1.el (cookie-delimiter): Added single "%" to regexp. 
+
+	* spook.el: Synch with GNU Emacs 21.1.
+	            Added custom support to variables.
+	            Added (provide 'spook)
+	
+	* yow.el: Synch with GNU Emacs 21.1
+	          Added custom support to variables.
+
+1998-04-07  SL Baur  <steve@altair.xemacs.org>
+
+	* Makefile (binkit): Use TAR/EXCLUDES variables from XEmacs.rules.
+
+1998-02-01  SL Baur  <steve@altair.xemacs.org>
+
+	* spook.lines: More NSA fodder.
+	Some suggested by Amir J. Katz <amir@ndsoft.com>
+
+1998-01-24  SL Baur  <steve@altair.xemacs.org>
+
+	* Makefile (VERSION): Update to package standard 1.0.
+	* package-info.in: Ditto.
+
+1998-01-17  SL Baur  <steve@altair.xemacs.org>
+
+	* Makefile (binkit): Create etc/ staging directory before copying
+	to it.
+	From Charles G Waldman <cgw@pgt.com>
+
+1998-01-02  SL Baur  <steve@altair.xemacs.org>
+
+	* yow.el (yow-file): Move yow.lines up a directory.
+
+	* spook.el (spook-phrases-file): Move spook.lines up a directory.
+
+	* Makefile: Update to new package interface.
+
+1997-12-30  SL Baur  <steve@altair.xemacs.org>
+
+	* Makefile: Fix typos.
+
+1997-12-28  SL Baur  <steve@altair.xemacs.org>
+
+	* Makefile (srckit): Delete target before recreating.
+
+1997-12-24  SL Baur  <steve@altair.xemacs.org>
+
+	* Makefile: Created.
+
